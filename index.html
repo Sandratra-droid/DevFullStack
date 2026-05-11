@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Parson Sandratra — Full Stack & DevOps</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+nav {
+  background: #020617;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+nav a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.section {
+  padding: 60px 20px;
+}
+
+h2 {
+  color: #38bdf8;
+}
+
+.btn {
+  background: #38bdf8;
+  padding: 10px 20px;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  background: #334155;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="container nav-container">
+    <h1>Parson.dev</h1>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="accueil" class="hero">
+  <div class="container">
+    <h2>Développeur Full Stack & DevOps Junior</h2>
+    <p>
+      Développement d’applications web, mobiles et logiciels avec déploiement
+      sur des infrastructures modernes (cloud, conteneurs, systèmes).
+    </p>
+    <a href="#projets" class="btn">Voir mes projets</a>
+  </div>
+</section>
+
+<section id="apropos" class="section">
+  <div class="container">
+    <h2>À propos</h2>
+    <p>
+      Étudiant en Master 1 Informatique, je combine développement logiciel,
+      administration systèmes et DevOps pour concevoir des solutions complètes,
+      performantes et déployables en production.
+    </p>
+  </div>
+</section>
+
+<section id="competences" class="section">
+  <div class="container">
+    <h2>Compétences</h2>
+
+    <h3>Développement Web</h3>
+    <p>Création d’interfaces modernes et dynamiques.</p>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React.js (SPA)</li>
+      <li>Bootstrap, Tailwind CSS</li>
+    </ul>
+
+    <h3>Backend</h3>
+    <p>Développement d’API et logique serveur.</p>
+    <ul>
+      <li>Node.js (API REST)</li>
+      <li>PHP</li>
+      <li>Authentification et sécurisation</li>
+    </ul>
+
+    <h3>Mobile & Logiciel</h3>
+    <ul>
+      <li>Kotlin (Android)</li>
+      <li>Java, Python, C#</li>
+    </ul>
+
+    <h3>Bases de données</h3>
+    <ul>
+      <li>MySQL</li>
+      <li>PostgreSQL</li>
+    </ul>
+
+    <h3>ERP & CMS</h3>
+    <ul>
+      <li>Odoo, Dolibarr</li>
+      <li>WordPress, Joomla</li>
+    </ul>
+
+    <h3>Systèmes</h3>
+    <ul>
+      <li>Windows Server (Active Directory, GPO)</li>
+      <li>Linux : Ubuntu, Debian (serveurs, SSH)</li>
+      <li>Virtualisation (VM, VPS)</li>
+    </ul>
+
+    <h3>Réseaux</h3>
+    <ul>
+      <li>TCP/IP, DNS, DHCP</li>
+      <li>LAN, VLAN, routage</li>
+      <li>VPN, sécurité réseau (bases)</li>
+    </ul>
+
+    <h3>Cloud & DevOps</h3>
+    <ul>
+      <li>AWS (EC2, VPC, stockage)</li>
+      <li>Docker (conteneurs, images)</li>
+      <li>CI/CD avec Jenkins</li>
+      <li>Déploiement sur VPS Linux</li>
+    </ul>
+
+  </div>
+</section>
+
+<section id="projets" class="section">
+  <div class="container">
+    <h2>Projets</h2>
+
+    <div class="card">
+      <h3>Application Web Full Stack</h3>
+      <p>
+        Application développée avec React et Node.js avec base PostgreSQL.
+      </p>
+      <ul>
+        <li>Authentification utilisateur</li>
+        <li>CRUD complet</li>
+        <li>Architecture API REST</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Application Mobile Android</h3>
+      <p>
+        Application Kotlin connectée à un backend API.
+      </p>
+      <ul>
+        <li>Interface dynamique</li>
+        <li>Connexion API REST</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>ERP Odoo & Dolibarr</h3>
+      <p>
+        Mise en place de solutions ERP pour gestion d’entreprise.
+      </p>
+      <ul>
+        <li>Installation et configuration</li>
+        <li>Gestion utilisateurs</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Infrastructure Système & Réseau</h3>
+      <p>
+        Configuration d’environnement Windows/Linux avec réseau.
+      </p>
+      <ul>
+        <li>Active Directory</li>
+        <li>Serveur Linux</li>
+        <li>Configuration réseau</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Déploiement Docker & CI/CD</h3>
+      <p>
+        Déploiement d’une application via conteneurs et pipeline CI/CD.
+      </p>
+      <ul>
+        <li>Dockerisation app</li>
+        <li>Jenkins pipeline</li>
+        <li>Déploiement VPS</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Email : sanparson28@gmail.com</p>
+    <p>GitHub : github.com/Sandratra-droid</p>
+  </div>
+</section>
+
+</body>
+</html>
